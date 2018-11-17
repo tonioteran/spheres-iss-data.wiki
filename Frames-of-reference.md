@@ -2,7 +2,11 @@
 
 There are a couple of important frames of reference to keep in mind re SPHERES operations.
 
+
+
 ## SPHERES body frame of reference
+
+The SPHERES fixed body frame is shown in the following figure. The +X axis points in the direction of the expansion port, +Z in the direction of the the pressure knob, and +Y completes the right-hand system.
 
 ![sphBFoR][sphBFoR]
 
