@@ -20,10 +20,19 @@ The following picture shows the orientation of the ISS's frame of reference with
 
 
 
+## VERTIGO Optics Mount
+
+The picture below shows the pose from body frame to left stereo camera frame. Note that here the CG is assumed to vary only along the SPHERES x-axis. The x-axis CG offset value 0.025m is the value which was used in the acquisition of many of the global metrology datasets. However, the CG was also calculated as: [ 0.00471 −0.000781 0.00166 ]' m [Eslinger MSc] (this is not used here). The position of the camera in the SPHERES geometric frame was defined in MIT_P3411 gspVERTIGO_2SatPaths.c as [0.045 0.030 0.234]' m.
+
+![PBtoC_OM][PBtoC_OM]
+
+
+
 
 [//]: # (media)     
                                                      
 [issBeacons]: https://raw.githubusercontent.com/tonioteran/spheres-iss-data/master/diagrams/issBeacons.png
 [sphBFoR]: https://raw.githubusercontent.com/tonioteran/spheres-iss-data/master/diagrams/sphBodyFoR.png
+[PBtoC_OM]: https://raw.githubusercontent.com/tonioteran/spheres-iss-data/master/diagrams/PBtoC_VERTIGO.png
 
 
